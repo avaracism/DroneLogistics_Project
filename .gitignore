@@ -5,7 +5,8 @@
 !/Algorithm/
 !/.gitignore
 !/settings.json
-
+# 允许追踪 Config 文件夹及其内容
+!/Config/
 # 如果你的代码在根目录，则用下面的规则代替上面的：
 # !/*.py
 # !/*.json
